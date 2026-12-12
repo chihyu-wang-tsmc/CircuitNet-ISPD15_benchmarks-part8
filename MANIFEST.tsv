@@ -1,0 +1,8 @@
+# Google Drive folder 1GjW-1LBx1563bg3pHQGvhcEyK2A9sYUB (CircuitNet), CircuitNet-ISPD15 and LICENSE, listed 2026-12-12
+path	bytes	sha256	check	stored_as	drive_id
+LICENSE	1505	c05c8f2f81d21eeed523007289e8340b206f05df39a4180def4f704489393bd9	size-verified	all	14yEAsInPp2hYWLfgtHI-FYCiICTAIvyC
+CircuitNet-ISPD15/graph_features/graph_infromation.tar.gz	123753781	b53892b4f1f5133a206275932fffbef0f6467c1096de8c75ff63aa3b8433ec39	size+gzip+tar-verified	part1:00-02	1WiBhEEGXBzmL5ueQataKbazHzRQIneCd
+CircuitNet-ISPD15/graph_features/instance_placement_gcell.tar.gz	1955989756	-	not-downloaded	-	1EYcXapMF-c8WOcAFwATrMxwzWI-xitXQ
+CircuitNet-ISPD15/graph_features/instance_placement_micron.tar.gz	2724127925	-	not-downloaded	-	1dZrouqyFua22_r_VAaN9JBvtkgsmUJdu
+CircuitNet-ISPD15/DEF.tar.gz	11397704623	7219caaffabdb2d3e5b8c117ce211fb84d1e3cd5b038f74c5377da165b074804	size+gzip+tar-verified	part16:000-008,part17:009-018,part18:019-028,part19:029-038,part20:039-048,part21:049-058,part22:059-068,part23:069-078,part24:079-088,part25:089-098,part26:099-108,part27:109-118,part28:119-128,part29:129-138,part30:139-148,part31:149-158,part32:159-168,part33:169-178,part34:179-188,part35:189-198,part36:199-208,part37:209-218,part38:219-221	1ZzCqGrrrGwRDl6BT0PHdNUGf6a5yLG6T
+CircuitNet-ISPD15/routability_features.tar.gz	7588018472	a7ed5d8d76bcbe024b34cac10610cd8200cf6eb77718cc6b278f7aca1c7c5d94	size+gzip+tar-verified	part1:000-006,part2:007-016,part3:017-026,part4:027-036,part5:037-046,part6:047-056,part7:057-066,part8:067-076,part9:077-086,part10:087-096,part11:097-106,part12:107-116,part13:117-126,part14:127-136,part15:137-146,part16:147-147	1skK2NloJe3kPiHaTL7aCLBtWGAjo4ZXU
